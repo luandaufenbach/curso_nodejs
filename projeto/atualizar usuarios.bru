@@ -1,0 +1,17 @@
+meta {
+  name: atualizar usuarios
+  type: http
+  seq: 5
+}
+
+patch {
+  url: http://localhost:8080/users/68ab6a1f8bed27affa00e2a0
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "firstName": "rafael"
+  }
+}

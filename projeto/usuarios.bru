@@ -1,0 +1,20 @@
+meta {
+  name: usuarios
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/users
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "firstName": "blallbblb",
+    "lastName": "joao",
+    "email": "gustavo@gmail.com",
+    "password" : "12345678"
+  }
+}
